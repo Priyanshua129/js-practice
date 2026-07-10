@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p class="para" hidden><b>HI,</b> my name is Priyanshu and i am 20 years old.</p>
+    <button id="btn"> click me</button>
+
+    <script>
+        let btn = document.getElementById("btn");
+        let para = document.getElementsByTagName("p")[0];
+        btn.addEventListener('click', function() {
+            para.toggleAttribute("hidden")
+            this.textContent = para.hasAttribute("hidden") ? "Show" : "Hide";
+        });
+
+        //document.getElementById("btn").addEventListener('click', function() {
+        //  document.querySelectorAll("para")[0].toggleAttribute("hidden");
+        //});
+    </script>
+</body>
+
+</html>

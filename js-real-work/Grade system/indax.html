@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grade system</title>
+    <style>
+        #marks {
+            border: 2px solid black;
+            color: darkgreen;
+        }
+        
+        button {
+            background: #3326f3;
+            color: white;
+            border-radius: 5px;
+            border: 2px solid rgb(0, 0, 0);
+        }
+    </style>
+</head>
+
+<body>
+    <input type="number" id="marks" placeholder="Enter marks"><br><br>
+    <button onclick="grade()">Submit</button>
+    <h2 id="result"></h2>
+    <script>
+        function grade() {
+            let marks = Number(document.getElementById("marks").value);
+            let grade;
+            if (marks >= 90) grade = "A+";
+            else if (marks >= 80) grade = "A";
+            else if (marks >= 70) grade = "B";
+            else if (marks >= 60) grade = "C";
+            else if (marks >= 50) grade = "D";
+            else grade = "Fail";
+            document.getElementById("result").innerText = "Your grade is :" + grade;
+
+        }
+    </script>
+</body>
+
+</html>

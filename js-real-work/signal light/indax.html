@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signal checking</title>
+</head>
+
+<body>
+    <input type="text" id="color" placeholder="Enter color( red, green, yellow )"><br><br>
+    <button onclick="signalcheck()"> Check here</button>
+    <h2 id="result"></h2>
+    <script>
+        function signalcheck() {
+            let color = document.getElementById("color").value;
+            if (color === "red") {
+                document.getElementById("result").innerText = "STOP";
+            } else if (color === "yellow") {
+                document.getElementById("result").innerText = "WAIT";
+            } else if (color === "green") {
+                document.getElementById("result").innerText = "GOOOOOO";
+            } else color = "INVALID"
+        }
+    </script>
+</body>
+
+</html>

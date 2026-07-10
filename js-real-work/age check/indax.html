@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age check(comparsion opertaor)</title>
+
+</head>
+
+<body>
+    <input type="number" id="age" placeholder="Enter your age">
+    <button onclick="agechecker()">click to check </button>
+    <h2 id="result"></h2>
+    <script>
+        function agechecker() {
+            let a = Number(document.getElementById("age").value);
+            if (a >= 18) {
+                document.getElementById("result").innerText = "you are eligible for voting";
+            } else {
+                document.getElementById("result").innerText = "you are not eligible for voting";
+            }
+        }
+    </script>
+</body>
+
+</html>

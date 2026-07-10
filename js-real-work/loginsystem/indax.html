@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="email" id="username" placeholder="Enter user Name"><br><br>
+    <input type="password" id="pass" placeholder="Enter password"><br><br>
+    <button onclick="loginsystem()">Login</button>
+    <h2 id="result"></h2>
+    <!-- <script src="loginsystem.js"></script> -->
+    <script>
+        function loginsystem() {
+            let user = document.getElementById("username").value;
+            let passs = document.getElementById("pass").value;
+            if (user === "vashisthpriyanshu6@gmail.com" && passs === "Priyanshu@20") {
+                document.getElementById("result").innerText = "login successfully";
+            } else {
+                document.getElementById("result").innerText = " login failed"
+            }
+
+        }
+    </script>
+</body>
+
+</html>
