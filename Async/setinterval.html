@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SetInterval</title>
+</head>
+
+<body>
+    <h1>Hi sir</h1>
+    <button id="start">Start</button>
+    <button id="stop">Stop</button>
+
+    <script>
+        let startBtn = document.querySelector('#start');
+        let stopBtn = document.querySelector('#stop');
+        const stPrint = function statrConsoling() {
+            console.log("Hi, I'm Priyanshu");
+        }
+        let startInterval;
+        startBtn.addEventListener('click', function() {
+            startInterval = setInterval(stPrint, 1000);
+        })
+        stopBtn.addEventListener('click', function() {
+            clearInterval(startInterval);
+        })
+    </script>
+</body>
+
+</html>
