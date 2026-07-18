@@ -12,7 +12,7 @@ let result = nums.map((num) => {
     console.log("after second map", num);
     return num + 5;
 }).filter(function(num) {
-    console.log("after filter", [num]);
+    console.log("after filter", num);
     return num > 20;
 })
 console.log(result);
